@@ -1,8 +1,30 @@
 {
   "owner": "aquinomartins",
-  "syncedAt": "2026-12-30T14:20:36.926Z",
+  "syncedAt": "2026-12-31T14:32:54.162Z",
   "source": "github-api",
   "projects": [
+    {
+      "id": "open-theft-auto",
+      "name": "Open Theft Auto",
+      "title": "open theft auto",
+      "description": "A GTA-style open-world sandbox built in Godot 4.6 — pure GDScript: procedural city, driving, planes, helicopter, a wearable flight suit, wanted/police system and day/night cycle.",
+      "category": "Tecnologia",
+      "art": "code",
+      "tags": [
+        "Tecnologia",
+        "Projeto aberto"
+      ],
+      "objectives": [
+        "Conhecer a proposta do projeto",
+        "Investigar suas possibilidades",
+        "Acompanhar o desenvolvimento no repositório"
+      ],
+      "featured": false,
+      "homepage": "https://open-theft-auto.vercel.app/",
+      "sourceUrl": "https://github.com/aquinomartins/open-theft-auto",
+      "updatedAt": "2026-12-30T20:27:20Z",
+      "isFork": true
+    },
     {
       "id": "agrobanc2027",
       "name": "Agrobanc2027",
